@@ -1,6 +1,6 @@
 import { cookies } from "next/headers"
 import { NextResponse, type NextRequest } from "next/server"
-import { STRAPI_BASE_URL } from "./lib/strapi"
+import { STRAPI_BASE_URL } from "@/lib/strapi"
 
 const protectedRoutes = ['/dashboard']
 
