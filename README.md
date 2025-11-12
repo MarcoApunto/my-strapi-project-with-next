@@ -2,6 +2,8 @@
 
 Aplicación full stack que integra Next.js con Strapi CMS headless para gestión dinámica de contenido y autenticación de usuarios.
 
+[Vídeo de MiduDEV](https://www.youtube.com/watch?v=VosHdPQr6nI)
+
 ## Características
 
 - **Backend Headless CMS**: Strapi configurado con panel de administración
